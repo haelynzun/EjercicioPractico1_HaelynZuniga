@@ -1,0 +1,164 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #fff8f0;
+}
+
+header {
+  background-color: #ffd6e0;
+  color: #5b4b49;
+  padding: 20px 0;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  border-bottom-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+  letter-spacing: 1px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #5b4b49;
+  background-color: #ffe8ef;
+  padding: 10px 18px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background-color: #f8c8dc;
+  color: #3c2f2e;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+section {
+  padding: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+  color: #5b4b49;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #3c2f2e;
+  font-weight: 600;
+}
+
+/* Sección de bienvenida (página inicio) */
+.bienvenida {
+  text-align: center;
+  padding: 40px 20px;
+  color: #5b4b49;
+}
+
+/* Sección de libro nuevo (página inicio) */
+.nuevo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fff0f5;
+  padding: 30px;
+  border-radius: 20px;
+  margin: 20px auto;
+  max-width: 1000px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Contenedor de lista de libros (página libros) */
+.libros {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Estilo para cada libro (funciona en ambas páginas) */
+.libro {
+  background-color: #fff;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.libro:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.libro aside {
+  flex: 0 0 150px;
+}
+
+.libro aside img {
+  width: 150px;
+  height: auto;
+  border-radius: 15px;
+  border: 2px solid #ffd6e0;
+}
+
+.libro .info {
+  flex: 1;
+}
+
+.libro h3 {
+  margin-top: 0;
+  color: #3c2f2e;
+  font-size: 1.4em;
+}
+
+.libro p {
+  margin: 5px 0;
+  line-height: 1.5;
+}
+
+.precio {
+  color: #7b3e57; 
+  font-weight: bold;
+  font-size: 1.1em;
+  margin-top: 10px;
+}
+
+/* Sección de video (página inicio) */
+.video {
+  text-align: center;
+  padding: 30px;
+}
+
+.iframe-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+iframe {
+  border-radius: 15px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+footer {
+  background-color: #ffd6e0;
+  color: #5b4b49;
+  text-align: center;
+  padding: 15px;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+  margin-top: 40px;
+  box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.05);
+}
